@@ -1,0 +1,7 @@
+This folder contains static media assets for the Carpatis website.
+The user will place:
+- Carpatis.mp4 (for the background hero loop)
+- salamdecasa.jpg
+- carnatitrandafir.jpg
+- pastrama.jpg
+- pate.jpg

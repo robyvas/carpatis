@@ -1,0 +1,6 @@
+{
+  "name": "Carpatis - Mezeluri Tradiționale",
+  "description": "Site web premium pentru Carpatis, fabrică de mezeluri tradiționale din Suceava, Bucovina, fondată în 1991. Afumare artizanală pe lemn de esență tare.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

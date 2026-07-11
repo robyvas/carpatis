@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Manrope:wght@300..800&family=JetBrains+Mono:wght@300..700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Fraunces", Georgia, serif;
+  --font-display: "Fraunces", serif;
+  --font-sans: "Manrope", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-brand-red: #7c1a10;      /* Deep pastrama red */
+  --color-brand-red-light: #a62d20;/* Lighter pastrama accent */
+  --color-brand-forest: #142a1d;   /* Deep Bucovina pine/forest green */
+  --color-brand-forest-light: #22432f;
+  --color-brand-wood: #21130d;     /* Charcoal, smoked oak, dark wood */
+  --color-bg-cream: #faf7f2;       /* Warm antique craft paper/cream */
+  --color-bg-clay: #f2ebe4;        /* Soft clay rustic gray-beige */
+  
+  --animate-fade-in-up: fade-in-up 0.8s cubic-bezier(0.21, 0.6, 0.35, 1) forwards;
+  --animate-smoke-drift: smoke-drift 20s linear infinite;
+  --animate-draw-line: draw-line 0.6s ease-out forwards;
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes smoke-drift {
+  0% {
+    transform: translate(0, 0) scale(1) rotate(0deg);
+    opacity: 0.1;
+  }
+  50% {
+    transform: translate(30px, -20px) scale(1.1) rotate(10deg);
+    opacity: 0.3;
+  }
+  100% {
+    transform: translate(60px, -40px) scale(1.2) rotate(20deg);
+    opacity: 0;
+  }
+}
+
+@keyframes draw-line {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+/* Base custom styles to reinforce the premium look */
+html {
+  font-family: var(--font-sans);
+  background-color: var(--color-bg-cream);
+  color: var(--color-brand-wood);
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+}
+
+/* Custom Scrollbar - Hidden globally but preserving scrollability */
+::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+* {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+/* Utility to disable standard animations if reduced motion is preferred */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-delay: 0s !important;
+    animation-duration: 0s !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0s !important;
+    scroll-behavior: auto !important;
+  }
+}
